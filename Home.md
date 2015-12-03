@@ -3,11 +3,15 @@ Welcome to the NaMacro wiki!
 # NaMacro
 
 ## About
-NaMacro(NeoarcMacro) is simple macro Program using Google V8 Javascript Engine.
-The process focuses on an easily extensible, Editable by the developers.
+NaMacro(Neoarc's Macro) is simple macro program using Google V8 Javascript Engine.
+The process focuses on an easily extensible, editable by the developers. (I hate the bad GUI Macro :-1: )
 
 ## Features
+* Macro Player
+> Javascript runner
 
+* Macro Recorder (Recording mode)
+> Javascript Generator
 
 ## Modules
 * Mouse
