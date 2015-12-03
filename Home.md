@@ -1,20 +1,23 @@
 Welcome to the NaMacro wiki!
 
+# About
+NaMacro(NeoarcMacro) is Simple Macro Program using Google V8 Javascript Engine.
+
 # Modules
-* Mouse : 
+* Mouse
 > Handling mouse status. 
 Change cursor position, Button status (down, up), Process Click, etc.
 `system.mouse.move(0,0);`
 
-* Keyboard :
+* Keyboard
 > Handling Keyboard input.
 `system.keyboard.input('a');`
 
-* Screen? :
+* Screen?
 > Capture Screen to Image object or etc.                   
 `var image = screen.capture(100, 100, 500, 500); // [object Image]`
 
-* Twitter? :
+* Twitter?
 > Access twitter.
 `twitter.login();
 twitter.write("Twit");`
