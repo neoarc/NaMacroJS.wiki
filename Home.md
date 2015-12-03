@@ -1,9 +1,15 @@
 Welcome to the NaMacro wiki!
 
-# About
-NaMacro(NeoarcMacro) is Simple Macro Program using Google V8 Javascript Engine.
+# NaMacro
 
-# Modules
+## About
+NaMacro(NeoarcMacro) is simple macro Program using Google V8 Javascript Engine.
+The process focuses on an easily extensible, Editable by the developers.
+
+## Features
+
+
+## Modules
 * Mouse
 > Handling mouse status. 
 Change cursor position, Button status (down, up), Process Click, etc.
@@ -22,7 +28,7 @@ Change cursor position, Button status (down, up), Process Click, etc.
 `twitter.login();
 twitter.write("Twit");`
 
-# Running Flow
+## Running Flow
 1. Run NaMacro.exe
 2. Load 'NaMacro.js' And Compile Javascript
 3. Run function 'main()'
