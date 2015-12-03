@@ -2,9 +2,9 @@ Welcome to the NaMacro wiki!
 
 # Modules
 * Mouse : 
-Handling mouse status. 
-Change cursor position, Button status (down, up), Process Click, etc.
-`system.mouse.move(0,0);`
+> Handling mouse status. 
+> Change cursor position, Button status (down, up), Process Click, etc.
+> `system.mouse.move(0,0);`
 
 * Keyboard :
 Handling Keyboard input.
