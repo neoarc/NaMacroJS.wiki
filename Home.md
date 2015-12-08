@@ -32,6 +32,9 @@ Change cursor position, Button status (down, up), Process Click, etc.
 `twitter.login();
 twitter.write("Twit");`
 
+* Extended
+> Extended module. (etc)
+
 ## Macro Player running flow
 1. Run NaMacro.exe
 2. Load 'NaMacro.js' And Compile Javascript
