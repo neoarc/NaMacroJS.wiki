@@ -8,11 +8,10 @@ The process focuses on an easily extensible, editable by the developers. (I hate
 
 ## System Requirement
 * OS
-Windows XP
+> Windows XP
 
 * TTS Engine
-sdk: http://www.microsoft.com/downloads/details.aspx?FamilyID=5e86ec97-40a7-453f-b0ee-6583171b4530&DisplayLang=en
-document: https://msdn.microsoft.com/en-us/library/ms717077%28v=vs.85%29.aspx
+> Microsoft Speech Engine 5.3
 
 ## Features
 * Macro Player
