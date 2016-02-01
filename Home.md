@@ -4,7 +4,7 @@ Welcome to the NaMacro wiki!
 
 ## About
 NaMacro(Neoarc's Macro) is simple macro program using Google V8 Javascript Engine.
-The process focuses on an easily extensible, editable by the developers. (I hate the bad GUI Macro :-1: )
+The process focuses on an easily extensible, editable by the developers.
 
 ## System Requirement
 * OS
@@ -32,8 +32,8 @@ Change cursor position, Button status (down, up), Process Click, etc.
 
 * Screen
 > Capture Screen to Image object, Get Color from Screen Point or etc.                   
-`var image = screen.capture(100, 100, 500, 500); // [object Image]`
-`var color = screen.getPixel(100, 100);`
+    var image = screen.capture(100, 100, 500, 500); // [object Image]
+    var color = screen.getPixel(100, 100);
 
 * Twitter?
 > Access twitter.
