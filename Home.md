@@ -32,8 +32,8 @@ Change cursor position, Button status (down, up), Process Click, etc.
 
 * Screen
 > Capture Screen to Image object, Get Color from Screen Point or etc.                   
-    var image = screen.capture(100, 100, 500, 500); // [object Image]
-    var color = screen.getPixel(100, 100);
+`var image = screen.capture(100, 100, 500, 500); // [object Image]`
+`var color = screen.getPixel(100, 100);`
 
 * Twitter?
 > Access twitter.
