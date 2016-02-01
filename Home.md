@@ -35,7 +35,7 @@ Change cursor position, Button status (down, up), Process Click, etc.
 `var image = screen.capture(100, 100, 500, 500); // [object Image]`
 `var color = screen.getPixel(100, 100);`
 
-* Twitter?
+* Twitter? SNS?
 > Access twitter.
 `twitter.login();
 twitter.write("Twit");`
