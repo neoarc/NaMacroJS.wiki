@@ -8,7 +8,7 @@ The process focuses on an easily extensible, editable by the developers.
 
 ## System Requirement
 * OS
-> Windows XP
+> Windows XP (minimum requirement)
 
 * TTS Engine
 > Microsoft Speech Engine 5.3
@@ -17,8 +17,8 @@ The process focuses on an easily extensible, editable by the developers.
 * Macro Player
 > Javascript runner (Mouse, Keyboard control, TTS, Screen Capture, Image Processing, etc)
 
-* Macro Recorder (Recording mode)
-> Javascript Generator
+* Macro Recorder
+> Javascript Generator (Recording Mouse, Keyboard)
 
 ## Modules
 * Mouse
@@ -32,8 +32,8 @@ Change cursor position, Button status (down, up), Process Click, etc.
 
 * Screen
 > Capture Screen to Image object, Get Color from Screen Point or etc.                   
-`var image = screen.capture(100, 100, 500, 500); // [object Image]`
-`var color = screen.getPixel(100, 100);`
+`var image = system.screen.capture(100, 100, 500, 500); // [object Image]`
+`var color = system.screen.getPixel(100, 100);`
 
 * Twitter? SNS?
 > Access twitter.
@@ -43,9 +43,18 @@ twitter.write("Twit");`
 * Extended
 > Extended module. (etc)
 
+## Object
+* Window
+> Handling win32 window.
+Toggle visible, move, resize, Change text, etc.
+
+* Image
+> Handling captured image.
+Get pixel from x,y of Image, etc.
+
 ## Macro Player running flow
 1. Run NaMacro.exe
 2. Load 'NaMacro.js' And Compile Javascript
 3. Run function 'main()'
-4. When called 'exit()' Program will be terminated.
+4. Program will be terminated.
 
