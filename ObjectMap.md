@@ -17,6 +17,7 @@
 - findTrays
 - ttsSpeak
 - exit
+- notify (TODO)
 
 # consoleWindow
 -> [object Window]
@@ -90,6 +91,13 @@
 
 # File (TODO)
 ### Properties
+- name
+- extension
+- path
+- fullpath
+- size
+- hash
+
 ### Methods
 - open
 - read
