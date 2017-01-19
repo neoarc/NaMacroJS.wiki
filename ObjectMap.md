@@ -1,5 +1,5 @@
 # Global
-## Methods
+### Methods
 - include
 - sleep
 - setInterval
