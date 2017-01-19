@@ -10,15 +10,16 @@
 - prompt
 - print
 - trace
-- exit
 - getWindow
 - getActiveWindow
 - findWindows
 - findProcesses
 - findTrays
 - ttsSpeak
+- exit
 
 # consoleWindow
+-> [object Window]
 
 # system
 ### Properties
@@ -71,11 +72,13 @@
 - class
 - topmost
 - visible
+- childs (TODO)
 
 ### Methods
 - move
 - activate
 - addControl
+- findChild (TODO)
 
 # Image
 ### Properties
@@ -83,3 +86,13 @@
 - height
 
 ### Methods
+- findImage (TODO)
+
+# File (TODO)
+### Properties
+### Methods
+- open
+- read
+- readBytes
+- write
+- close
