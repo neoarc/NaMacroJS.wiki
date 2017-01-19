@@ -30,6 +30,7 @@
 ### Properties
 - x
 - y
+
 ### Methods
 - move
 - click
@@ -42,6 +43,7 @@
 
 # system.keyboard
 ### Properties
+
 ### Methods
 - down
 - up
@@ -52,6 +54,7 @@
 ### Properties
 - width
 -height
+
 ### Methods
 - capture
 - findColor
@@ -68,6 +71,7 @@
 - class
 - topmost
 - visible
+
 ### Methods
 - move
 - activate
@@ -77,4 +81,5 @@
 ### Properties
 - width
 - height
+
 ### Methods
