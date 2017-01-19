@@ -21,16 +21,16 @@
 # consoleWindow
 
 # system
-## Properties
+### Properties
 - mouse
 - keyboard
 - screen
 
 # system.mouse
-## Properties
+### Properties
 - x
 - y
-## Methods
+### Methods
 - move
 - click
 - lbuttonDown
@@ -41,25 +41,25 @@
 - wheelUp
 
 # system.keyboard
-## Properties
-## Methods
+### Properties
+### Methods
 - down
 - up
 - typeString
 - on
 
 # system.screen
-## Properties
+### Properties
 - width
 -height
-## Methods
+### Methods
 - capture
 - findColor
 - getPixel
 - setAero
 
 # Window
-## Properties
+### Properties
 - x
 - y
 - width
@@ -68,13 +68,13 @@
 - class
 - topmost
 - visible
-## Methods
+### Methods
 - move
 - activate
 - addControl
 
 # Image
-## Properties
+### Properties
 - width
 - height
-## Methods
+### Methods
