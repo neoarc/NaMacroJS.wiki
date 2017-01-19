@@ -53,7 +53,7 @@
 # system.screen
 ### Properties
 - width
--height
+- height
 
 ### Methods
 - capture
