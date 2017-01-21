@@ -1,23 +1,23 @@
 # Global
 ### Methods
-- include
-- sleep
-- setInterval
-- clearInterval
-- setTimeout
-- alert
-- confirm
-- prompt
-- print
-- trace
-- getWindow
-- getActiveWindow
-- findWindows
-- findProcesses
-- findTrays
-- ttsSpeak
-- exit
-- notify (TODO)
+- include(filename:string)
+- sleep(milliseconds:number)
+- setInterval(interval, callback_function)
+- clearInterval(timer_id)
+- setTimeout(milliseconds, callback_function)
+- alert(message[, title[, type]])
+- confirm(message[, title])
+- prompt(message[, title[, default_message]])
+- print(text)
+- trace(text)
+- getWindow(x, y)
+- getActiveWindow()
+- findWindows(title)
+- findProcesses (TODO)
+- findTrays (TODO)
+- ttsSpeak(text)
+- exit()
+- notify(message) (TODO)
 
 # consoleWindow
 -> [object Window]
@@ -34,23 +34,23 @@
 - y
 
 ### Methods
-- move
-- click
-- lbuttonDown
-- lbuttonUp
-- rbuttonDown
-- rbuttonUp
-- wheelDown
-- wheelUp
+- move(x, y)
+- click([x, y])
+- lbuttonDown([x, y])
+- lbuttonUp([x, y])
+- rbuttonDown([x, y])
+- rbuttonUp([x, y])
+- wheelDown([x, y]) (TODO)
+- wheelUp([x, y]) (TODO)
 
 # system.keyboard
 ### Properties
 
 ### Methods
-- down
-- up
-- typeString
-- on
+- down(key_code)
+- up(key_code)
+- typeString(text)
+- on(key_code, hotkey_handler_function)
 
 # system.screen
 ### Properties
@@ -58,10 +58,10 @@
 - height
 
 ### Methods
-- capture
-- findColor
-- getPixel
-- setAero
+- capture(x, y, width, height)
+- findColor(color[, x, y, width, height])
+- getPixel(x, y)
+- setAero(is_aero:boolean)
 
 # Window
 ### Properties
@@ -76,9 +76,9 @@
 - childs (TODO)
 
 ### Methods
-- move
-- activate
-- addControl
+- move(x, y[, width, height])
+- activate()
+- addControl(type, x, y, width, height[, text[, visible[, command_callback]]])
 - findChild (TODO)
 
 # Image
@@ -87,7 +87,7 @@
 - height
 
 ### Methods
-- findImage (TODO)
+- findImage(image_object) (TODO)
 
 # File (TODO)
 ### Properties
@@ -99,8 +99,8 @@
 - hash
 
 ### Methods
-- open
-- read
-- readBytes
-- write
-- close
+- open()
+- read()
+- readBytes()
+- write(text)
+- close()
