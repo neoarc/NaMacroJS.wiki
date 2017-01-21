@@ -20,7 +20,7 @@
 - notify(message) (TODO)
 
 # consoleWindow
--> [object Window]
+-> Console window where text is printed via the print or trace methods.
 
 # system
 ### Properties
