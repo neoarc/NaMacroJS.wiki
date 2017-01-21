@@ -76,6 +76,7 @@
 - childs (TODO)
 
 ### Methods
+- constructor()
 - move(x, y[, width, height])
 - activate()
 - addControl(type, x, y, width, height[, text[, visible[, command_callback]]])
@@ -87,20 +88,22 @@
 - height
 
 ### Methods
-- findImage(image_object) (TODO)
+- constructor(filename)
+- getPixel(x, y)
+- findImage(image_object) : {x, y}
 
-# File (TODO)
+# File
 ### Properties
 - name
-- extension
-- path
-- fullpath
-- size
-- hash
+- extension (TODO)
+- path (TODO)
+- fullpath (TODO)
+- size (TODO)
+- hash (TODO)
 
 ### Methods
-- open()
+- constructor(filename)
 - read()
-- readBytes()
+- readBytes() (TODO)
 - write(text)
 - close()
