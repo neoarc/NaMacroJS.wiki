@@ -17,7 +17,7 @@
 - findTrays (TODO)
 - ttsSpeak(text)
 - exit()
-- notify(message) (TODO)
+- notify(message)
 
 # consoleWindow
 -> Console window where text is printed via the print or trace methods.
