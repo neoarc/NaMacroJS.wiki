@@ -1,7 +1,7 @@
 # Global
 ### Methods
-- include(filename:string)
-- sleep(milliseconds:number)
+- include(filename)
+- sleep(milliseconds)
 - setInterval(interval, callback_function)
 - clearInterval(timer_id)
 - setTimeout(milliseconds, callback_function)
@@ -74,6 +74,7 @@
 - topmost
 - visible
 - childs (TODO)
+- state (TODO)
 
 ### Methods
 - constructor()
