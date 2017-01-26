@@ -13,14 +13,14 @@
 - getWindow(x, y)
 - getActiveWindow()
 - findWindows(title)
-- findProcesses (TODO)
-- findTrays (TODO)
+- findProcesses (TODO) `find process with conditions`
+- findTrays (TODO) (check)
 - ttsSpeak(text)
 - exit()
 - notify(message)
 
 # consoleWindow
--> Console window where text is printed via the print or trace methods.
+> Console window where text is printed via the print or trace methods.
 
 # system
 ### Properties
@@ -45,6 +45,7 @@
 
 # system.keyboard
 ### Properties
+> none
 
 ### Methods
 - down(key_code)
@@ -64,6 +65,9 @@
 - setAero(is_aero:boolean)
 
 # Window
+### Constructor
+- new Window()
+
 ### Properties
 - x
 - y
@@ -73,38 +77,41 @@
 - class
 - topmost
 - visible
-- childs (TODO)
-- state (TODO)
+- childs (TODO) `access all child windows`
+- state (TODO) `normal, maximized, minimized`
 
 ### Methods
-- constructor()
 - move(x, y[, width, height])
 - activate()
-- addControl(type, x, y, width, height[, text[, visible[, command_callback]]])
-- findChild (TODO)
+- addControl(type, x, y, width, height[, text[, visible[, command_callback_function]]])
+- findChild (TODO) `find child windows with conditions`
 
 # Image
+### Constructor
+- new Image(filename)
+
 ### Properties
 - width
 - height
 
 ### Methods
-- constructor(filename)
 - getPixel(x, y)
-- findImage(image_object) : {x, y}
+- findImage(image_object) : { x, y }
 
 # File
+### Constructor
+- new File(filename[, mode])
+
 ### Properties
-- name
-- extension (TODO)
-- path (TODO)
-- fullpath (TODO)
-- size (TODO)
-- hash (TODO)
+- name `full path (TODO: change to relative path)`
+- extension (TODO) `file extension`
+- path (TODO) `path only`
+- fullpath (TODO) `full path`
+- size (TODO) `file size`
+- hash (TODO) `hashcode`
 
 ### Methods
-- constructor(filename)
 - read()
-- readBytes() (TODO)
+- readBytes() (TODO) (check)
 - write(text)
 - close()
