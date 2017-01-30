@@ -73,14 +73,17 @@
 - y
 - width
 - height
+- clientWidth
+- clientHeight
 - text
 - class
 - topmost
 - visible
 - childs (TODO) `access all child windows`
-- state (TODO) `normal, maximized, minimized`
+- state `normal, maximized, minimized`
 
 ### Methods
+- create([x, y[, width, height]])
 - move(x, y[, width, height])
 - activate()
 - addControl(type, x, y, width, height[, text[, visible[, command_callback_function]]])
