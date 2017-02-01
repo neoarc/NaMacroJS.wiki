@@ -27,7 +27,10 @@
 - mouse
 - keyboard
 - screen
-- name (TODO) `Log-in user name`
+- name (TODO) `logged-in user name`
+
+### Methods
+- execute (TODO) `run process`
 
 # system.mouse
 ### Properties
@@ -103,6 +106,8 @@
 ### Methods
 - getPixel(x, y)
 - findImage(image_object) : { x, y }
+- reset() `reset buffer Immediately (for faster clear memory)`
+- save(filename) (TODO)
 
 # File
 ### Constructor
@@ -120,4 +125,10 @@
 - read()
 - readBytes() (TODO) (check)
 - write(text)
+- move (TODO) (check: static?)
+- rename (TODO) (check: static?)
+- copy (TODO) (check: static?)
 - close()
+
+### Class Methods (Static)
+- getFileList (TODO)
