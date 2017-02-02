@@ -28,6 +28,7 @@
 - keyboard
 - screen
 - name (TODO) `logged-in user name`
+- clipboard (TODO) `clipboard data? object?`
 
 ### Methods
 - execute (TODO) `run process`
