@@ -31,7 +31,7 @@
 - clipboard (TODO) `clipboard data? object?`
 
 ### Methods
-- execute (TODO) `run process`
+- execute(exepath[, arguments]) (TODO) `run process`
 
 # system.mouse
 ### Properties
@@ -47,8 +47,11 @@
 - rbuttonUp([x, y])
 - wheelDown([x, y]) (TODO)
 - wheelUp([x, y]) (TODO)
+- postMove(x, y) (TODO)
 - postLbuttonDown([x, y]) `Post Message WM_LBUTTONDOWN`
 - postLbuttonUp([x, y]) `Post Message WM_LBUTTONUP`
+- postRbuttonDown([x, y]) (TODO)
+- postRbuttonUp([x, y]) (TODO)
 
 # system.keyboard
 ### Properties
