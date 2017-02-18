@@ -31,7 +31,7 @@
 - clipboard (TODO) `clipboard data? object?`
 
 ### Methods
-- execute(exepath[, arguments]) (TODO) `run process`
+- execute(exepath[, arguments[, is_show]]) `run process`
 
 # system.mouse
 ### Properties
@@ -111,7 +111,7 @@
 - getPixel(x, y)
 - findImage(image_object) : { x, y }
 - reset() `reset buffer Immediately (for faster clear memory)`
-- save(filename) (TODO)
+- save(filename) `save to image file (aaa.bmp | aaa.jpg | aaa.png | ...)`
 
 # File
 ### Constructor
