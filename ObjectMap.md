@@ -91,6 +91,7 @@
 - visible
 - childs (TODO) `access all child windows`
 - state `normal, maximized, minimized`
+- icon (TODO) `access window icon`
 
 ### Methods
 - create([x, y[, width, height]])
