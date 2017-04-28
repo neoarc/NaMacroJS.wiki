@@ -27,7 +27,8 @@
 - mouse
 - keyboard
 - screen
-- name (TODO) `logged-in user name`
+- pcname (TODO) `pc name, ex: DESKTOP-ABC`
+- username (TODO) `logged-in user name, ex: neoarc`
 - clipboard (TODO) `clipboard data? object?`
 
 ### Methods
