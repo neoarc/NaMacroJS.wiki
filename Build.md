@@ -2,6 +2,12 @@
 ## IDE
 * MS Visual Studio 2015
 
-## Environment Variables
-* MS_SPEECH_SDK: `$(ProgramFiles)\Microsoft Speech SDK 5.1\`
-* GOOGLE_V8: `Google V8 Root` (References: build\Debug\lib, build\Release\lib)
+## Plug-In
+* Nuget Package Manager
+
+## Step by Step
+1. Clone repo
+2. Update git-subModule (NaLib)
+3. Open solution: NaMacro.sln
+4. Build
+5. Copy V8 dlls to Output folder
