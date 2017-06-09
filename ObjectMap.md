@@ -30,6 +30,7 @@
 - pcname (TODO) `pc name, ex: DESKTOP-ABC`
 - username (TODO) `logged-in user name, ex: neoarc`
 - clipboard (TODO) `clipboard data? object?`
+- registry (TODO)
 
 ### Methods
 - execute(exepath[, arguments[, is_show]]) `run process`
@@ -74,6 +75,14 @@
 - findColor(color[, x, y, width, height])
 - getPixel(x, y)
 - setAero(is_aero:boolean)
+
+# system.registry
+### Properties
+- * (any keyname) (TODO) (check) `system.registry["current_user/aaa/bbb/key"]`
+
+### Methods
+- get(key) (TODO)
+- set(key, value) (TODO)
 
 # Window
 ### Constructor
