@@ -27,13 +27,14 @@
 - mouse
 - keyboard
 - screen
-- pcname (TODO) `pc name, ex: DESKTOP-ABC`
-- username (TODO) `logged-in user name, ex: neoarc`
+- pcname `pc name, ex: DESKTOP-ABC`
+- username `logged-in user name, ex: neoarc`
 - clipboard (TODO) `clipboard data? object?`
 - registry (TODO)
 
 ### Methods
-- execute(exepath[, arguments[, is_show]]) `run process`
+- execute(exepath[, arguments[, is_show]]) `run process, returns exit code`
+- executeAsync(exepath[, arguments[, is_show]]) (TODO) `run process only`
 
 # system.mouse
 ### Properties
@@ -135,7 +136,8 @@
 - fullpath (TODO) `full path`
 - size (TODO) `file size`
 - hash (TODO) `hashcode`
-
+- isExist (TODO) `check file exist`
+-
 ### Methods
 - read()
 - readBytes() (TODO) (check)
