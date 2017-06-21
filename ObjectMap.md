@@ -33,8 +33,8 @@
 - registry (TODO)
 
 ### Methods
-- execute(exepath[, arguments[, is_show]]) `run process, returns exit code`
-- executeAsync(exepath[, arguments[, is_show]]) (TODO) `run process only`
+- execute(exepath[, arguments[, is_show]]) `run process only (async)`
+- executeSync(exepath[, arguments[, is_show]]) `run process, returns exit code`
 
 # system.mouse
 ### Properties
@@ -136,7 +136,7 @@
 - fullpath (TODO) `full path`
 - size (TODO) `file size`
 - hash (TODO) `hashcode`
-- isExist (TODO) `check file exist`
+- exist `check file exist (true | false)`
 -
 ### Methods
 - read()
