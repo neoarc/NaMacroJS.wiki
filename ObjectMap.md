@@ -18,6 +18,7 @@
 - ttsSpeak(text)
 - exit()
 - notify(message)
+- fetch(url[, options]) : [Promise Object] `similar with fetch API in web`
 
 # consoleWindow
 > Console window where text is printed via the print or trace methods.
